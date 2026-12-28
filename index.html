@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Green Leaf Organic Market</title>
+
+<style>
+
+/* UNIVERSAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+.nav-links {
+    display: flex;
+    background: linear-gradient(to right, rgb(2,37,2), rgb(5,73,5));
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom: 4px solid orange;
+    height: 70px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-links button {
+    background-color: rgb(218,106,32);
+    color: white;
+    border-radius: 4px;
+    padding: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.logo h3 {
+    text-transform: uppercase;
+    color: white;
+    font-size: 20px;
+}
+
+.logo h4 {
+    text-transform: uppercase;
+    color: rgb(197,216,26);
+    font-size: 15px;
+}
+
+/* HERO SECTION */
+.hero-section {
+    background-image: url(image.jpg);
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 25px;
+    
+}
+
+.hero h1,
+.hero h3,
+.hero p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding: 15px;
+}
+
+.hero h3 {
+    color: rgb(4, 51, 14);
+    padding: 10px;
+}
+
+.hero button {
+    background-color: rgb(218,106,32);
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ABOUT SECTION */
+.about-us {
+    background: white;
+    padding: 20px 5%;
+}
+
+.about h3 {
+    color: orange;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.about h2 {
+    color: black;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: black;
+    line-height: 1.6;
+}
+
+/* CATEGORIES */
+.container {
+    background-color: white;
+    padding: 20px 5%;
+}
+
+.container h2 {
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.container > p {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: rgb(250, 245, 245);
+    color: black;
+    gap: 20px;
+    padding: 15px;
+}
+
+.grid-items {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    border-top: 4px solid green;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    text-align: center;
+}
+
+.grid-items h3 {
+    color: green;
+}
+
+.grid-items p {
+    color: black;
+    
+}
+
+.grid-items a {
+    text-decoration: none;
+    color: orange;
+    font-weight: bold;
+}
+
+/* FEATURES */
+.features-container {
+    background: white;
+    padding: 30px ;
+    text-align: center;
+}
+
+.features-container h2 {
+    font-size: 32px;
+    color: #315b35;
+    margin-bottom: 15px;
+}
+
+.features-container > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+}
+
+
+
+.card h3 {
+    color: #315b35;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.container-subscription {
+    margin: 30px 5%;
+    padding: 30px;
+    background-color: #fff3c4;
+    border-left: 6px solid #d97706;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-subscription h2 {
+    color: #663b20;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.container-subscription p {
+    color: #70452c;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.container-subscription button {
+    background-color: #06452e;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* LATEST ANNOUNCEMENTS */
+.announcements {
+    padding: 20px 7%;
+    background-color: white;
+    min-height: 450px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.announcements h2 {
+    color: #063d2c;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.announcements ul {
+    padding-left: 45px;
+}
+
+.announcements li {
+    color: #333;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #063d2c;
+    color: white;
+    padding: 30px ;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <nav class="nav-links">
+
+        <div class="logo">
+            <h3>greenleaf</h3>
+            <h4>organic market</h4>
+        </div>
+
+        <a href="#">home</a>
+        <a href="#">about</a>
+        <a href="#">products</a>
+        <a href="#">subscriptions</a>
+        <button>shop now</button>
+</nav>
+</header>
+<!-- HERO SECTION -->
+<section class="hero-section">
+<div class="hero">
+        <h3>FRESH HARVEST . FARM TO TABLE</h3>
+        <h1> BRING FRESH ORGANIC GOODNESS<br>TO YOUR HOME</h1>
+        <p>Discover pesticide-free vegetables, cold-pressed oils,and artisan pantry essentials delivered straight from local farms. </p>
+<button>order fresh box</button>
+</div>
+</section>
+<!-- ABOUT SECTION -->
+<section class="about-us">
+    <div class="about">
+        <h3>pure food, healthy living</h3>
+        <h2>about our market</h2>
+        <p>GreenLeaf Organic Market connects health-conscious families with certified local growers. Every harvest is picked fresh, packed without plastic, and delivered within 24 hours to preserve natural nutrients, flavor, and sustainability.</p>
+</div>
+</section>
+<!-- CATEGORIES -->
+<div class="container">
+    <h2>explore our categories</h2>
+    <p>Choose wholesome staples tailored for your daily kitchen needs.</p>
+    <div class="grid-container">
+        <div class="grid-items">
+            <h3>FRESH PRODUCE</h3>
+            <p>Seasonal leafy greens, heirloom tomatoes, root vegetables,and orchard fruits picked daily.</p>
+            <a href="#">SHOP NOW</a>
+        </div>
+        <div class="grid-items">
+            <h3>ORGANIC PANTRY</h3>
+            <p>Cold-pressed wood-ghani oils, unpolished millets,wildflower honey, and heirloom grains.</p>
+            <a href="#">SHOP NOW</a>
+        </div>
+        <div class="grid-items">
+            <h3>ARTISAN DAIRY</h3>
+            <p> Farm-fresh A2 milk, cultured butter, handmade paneer, and probiotic village curd.</p>
+            <a href="#">SHOP NOW</a>
+        </div>
+    </div>
+</div>
+<!-- FEATURES -->
+<section class="features-container">
+    <h2>WHY CHOOSE US?</h2>
+    <p>Creating a cleaner and healthier food experience for every household.</p>
+    <div class="features-grid">
+        <div class="card">
+            <h3>100% CERTIFIED</h3>
+            <p>Lab-tested organic produce free from synthetic sprays.</p>
+        </div>
+        <div class="card">
+            <h3>LOCAL FARMERS</h3>
+            <p>Lab-tested organic produce free from synthetic sprays.</p>
+        </div>
+        <div class="card">
+            <h3>24-HR DELIVERY</h3>
+            <p>Harvested at dawn and delivered chilled to your door.</p>
+        </div>
+        <div class="card">
+            <h3>ECO PACKAGING</h3>
+            <p>Reusable cloth totes and biodegradable paper crates.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SUBSCRIPTION -->
+<section class="container-subscription">
+    <h2>WEEKLY HARVEST BOX 2027 NOW OPEN</h2>
+    <p>Take the first step toward effortless healthy eating. Subscriptions are open for weekly and biweekly plans.</p>
+    <p><strong>Included:</strong> 12 seasonal vegetables, 3 fruit varieties,and a rotating pantry sample.</p>
+
+    <p><strong>Delivery Slots:</strong> Every Tuesday, Thursday, and Saturday morning before 8:00 AM.</p>
+    <button>SUBSCRIBE NOW</button>
+</section>
+<!-- LATEST ANNOUNCEMENTS -->
+<section class="announcements">
+    <h2>LATEST ANNOUNCEMENTS</h2>
+    <ul>
+        <li> Weekly Harvest Box subscriptions open for the new season.</li>
+        <li>Weekend Farmers' Pop-Up Market registration is now live.</li>
+        <li>Healthy Meal Prep & Nutrition Workshop scheduled for January.</li>
+        <li>Fresh cold-pressed sesame and groundnut oil batch arriving soon</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p> &copy;2026 GreenLeaf Organic Market. All Rights Reserved. </p>
+
+</footer>
+
+</body>
+</html>
